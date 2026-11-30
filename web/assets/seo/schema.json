@@ -104,6 +104,7 @@
       "worksFor": { "@id": "https://medicina-familiar.co/#clinic" },
       "sameAs": [
         "https://www.facebook.com/doctora.angelica.lamesa",
+        "https://www.instagram.com/dra_angelica_la_mesa/",
         "https://www.linkedin.com/in/maryi-ang%C3%A9lica-granados-silva-2976b969/"
       ]
     },
@@ -164,7 +165,7 @@
           "name": "¿Por qué acudir a un especialista en medicina familiar si ya tienes médico de cabecera, EPS u otro médico tratante?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "El tiempo de atención con médicos de la EPS —tanto médicos generales como especialistas— suele ser limitado, muchas veces entre unos 10 y 20 minutos. Con ese tiempo suele alcanzar solo para uno o, como máximo, dos problemas de salud; acorta la entrevista clínica y a veces limita o impide una exploración física adecuada, lo que aumenta el margen de error para diagnosticar y tratar bien. La medicina familiar y comunitaria se forma para ese tipo de conversación. El posgrado se realiza en rotaciones supervisadas por distintas áreas clínicas. El objetivo no es igualar a cada especialista en su propio terreno, sino desarrollar una mirada que integre lo que en otros niveles suele verse fragmentado. El médico general y los especialistas de tu EPS siguen siendo tus médicos tratantes. La atención con la Dra. Angélica es adicional y ayuda a integrar opiniones y manejos: más tiempo, profundidad y seguimiento. También puede evitar errores cuando varios especialistas no coordinan; por ejemplo, un cardiólogo puede prescribir un medicamento que daña tu función renal y el médico de familia es quien suele detectarlo y corregirlo."
+            "text": "Más tiempo para escucharte. En las consultas de la EPS, tanto con médicos generales como con especialistas, el tiempo suele ser corto: muchas veces entre 10 y 20 minutos. Con tan poco tiempo, normalmente solo alcanza para hablar de uno o, como máximo, dos problemas de salud. La conversación se acorta y a veces no hay espacio para una buena exploración física, lo que aumenta el riesgo de errores al diagnosticar y tratar. Con la Dra. Angélica, la consulta es distinta: ella te dedica el tiempo que necesitas para escucharte, entender qué te pasa y revisarte con calma. Una especialidad hecha para escuchar. La medicina familiar y comunitaria se estudia justamente para este tipo de conversación. La formación de posgrado se hace rotando, con supervisión, por distintas áreas de la medicina. El objetivo no es saber más que cada especialista en su campo, sino tener una mirada que une lo que en otros lugares suele verse por separado: el cardiólogo solo ve el corazón, el nefrólogo solo ve los riñones; en cambio, el médico familiar te ve y te enfoca como un todo. Tu médico de cabecera. Los médicos de tu EPS pueden seguir siendo tus médicos tratantes. Pero la Dra. Angélica puede ser tu médico de familia, tu médico de cabecera: te conoce mejor que cualquier otro médico, te dedica más tiempo, más profundidad y un seguimiento cercano, y ayuda a unir las opiniones y los tratamientos de cada uno de los otros médicos. También puede ayudar a evitar errores cuando los especialistas no se coordinan entre sí. Por ejemplo, un cardiólogo puede recetarte un medicamento que afecta tus riñones, y el médico de familia es quien suele darse cuenta y corregirlo a tiempo."
           }
         },
         {
@@ -180,7 +181,7 @@
           "name": "¿Cuál es la modalidad de la consulta?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "El consultorio atiende en modalidad particular: puedes solicitar la cita y la valoración directamente aquí, por WhatsApp o correo electrónico. Esto no sustituye el circuito que sigas con tu EPS u otro asegurador, autorizaciones, remisiones obligatorias ni servicios de urgencias."
+            "text": "La modalidad de la consulta puede ser presencial, por videollamada o domiciliaria."
           }
         },
         {
@@ -196,7 +197,7 @@
           "name": "¿Hay atención para todas las edades?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Conviene conocer y mirar a la familia en conjunto: la enfermedad de un ser querido o situaciones familiares complejas pueden tener una relación crucial con tu salud y tu tratamiento."
+            "text": "La medicina familiar atiende a personas de todas las edades. En una misma consulta, la Dra. Angélica puede cuidar de un bebé, un niño, un adolescente, un adulto o un adulto mayor. Eso significa que no tienes que buscar un médico distinto para cada integrante de tu casa. Con un solo médico que conoce a toda tu familia, es más fácil entender lo que le pasa a cada uno, porque la salud de las personas que viven juntas suele estar muy relacionada. Además, al acompañarte durante muchos años, conoce cómo cambian tus necesidades en cada etapa de la vida, desde los primeros controles hasta el cuidado en la vejez."
           }
         },
         {
