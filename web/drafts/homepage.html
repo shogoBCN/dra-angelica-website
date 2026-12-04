@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<!--
+  Borrador de portada. No reemplaza web/index.html.
+  Decisiones abiertas, a propósito:
+  - No publica el valor de la consulta. Los anuncios dicen $150.000; ella decide si se muestra.
+  - El edificio es Torres Andaki. El piso 2 sale de Doctoralia y hay que confirmarlo antes de publicar.
+  - No muestra el número de tarjeta profesional.
+  - El aviso de datos es un texto de maqueta. Lo tiene que revisar alguien que conozca la Ley 1581.
+-->
+<html lang="es-CO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Médica familiar en La Mesa | Dra. Angélica Granados Silva</title>
+    <meta
+      name="description"
+      content="Médica familiar en La Mesa, Cundinamarca. Consulta particular con tiempo para escucharte: prevención, crónicos y toda la familia. Pide cita por WhatsApp."
+    />
+    <link rel="canonical" href="https://medicina-familiar.co/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:title" content="Médica familiar en La Mesa | Dra. Angélica Granados Silva" />
+    <meta
+      property="og:description"
+      content="Médica familiar en La Mesa, Cundinamarca. Consulta particular con tiempo para escucharte: prevención, crónicos y toda la familia. Pide cita por WhatsApp."
+    />
+    <meta property="og:url" content="https://medicina-familiar.co/" />
+    <meta property="og:image" content="https://medicina-familiar.co/assets/images/about/angelica.jpg" />
+    <link rel="icon" href="../assets/images/brand/logo-teal-transparent.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;1,9..144,500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MedicalClinic",
+            "@id": "https://medicina-familiar.co/#clinic",
+            "name": "Consultorio · Dra. Angélica Granados Silva",
+            "url": "https://medicina-familiar.co/",
+            "telephone": "+57-310-770-0625",
+            "email": "doc.angelica@medicina-familiar.co",
+            "image": "https://medicina-familiar.co/assets/images/about/angelica.jpg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Calle 8 #24-12, Torres Andaki, piso 2",
+              "addressLocality": "La Mesa",
+              "addressRegion": "Cundinamarca",
+              "addressCountry": "CO"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 4.6295574,
+              "longitude": -74.4663571
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "08:00",
+                "closes": "17:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "13:00"
+              }
+            ],
+            "areaServed": ["La Mesa", "Región del Tequendama"]
+          },
+          {
+            "@type": "Physician",
+            "@id": "https://medicina-familiar.co/#physician",
+            "name": "Dra. Angélica Granados Silva",
+            "medicalSpecialty": "Medicina familiar y comunitaria",
+            "telephone": "+57-310-770-0625",
+            "email": "doc.angelica@medicina-familiar.co",
+            "image": "https://medicina-familiar.co/assets/images/about/angelica.jpg",
+            "worksFor": { "@id": "https://medicina-familiar.co/#clinic" },
+            "knowsLanguage": ["es-CO", "en", "fr", "ca"],
+            "sameAs": [
+              "https://www.instagram.com/dra_angelica_la_mesa/",
+              "https://www.facebook.com/doctora.angelica.lamesa",
+              "https://www.linkedin.com/in/maryi-ang%C3%A9lica-granados-silva-2976b969/"
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --bg: #f3f8f7;
+        --surface: #ffffff;
+        --ink: #142326;
+        --muted: #4a5e5c;
+        --accent: #1a6f78;
+        --accent-dark: #145860;
+        --soft: #e5f4f2;
+        --line: #d3e7e3;
+        --gold: #a6843d;
+        --sans: "DM Sans", system-ui, sans-serif;
+        --serif: "Fraunces", Georgia, serif;
+        --shadow: 0 18px 50px rgba(20, 35, 38, 0.08);
+        --header: 4.5rem;
+        --wide: 72rem;
+        --measure: 38rem;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: calc(var(--header) + 0.75rem);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--sans);
+        font-size: 1.0625rem;
+        line-height: 1.6;
+        color: var(--ink);
+        background:
+          radial-gradient(90% 50% at 100% -10%, rgba(118, 209, 193, 0.28), transparent 55%),
+          radial-gradient(70% 40% at 0% 20%, rgba(86, 193, 201, 0.12), transparent 50%),
+          var(--bg);
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      a:hover {
+        color: var(--accent-dark);
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      .skip {
+        position: absolute;
+        left: 1rem;
+        top: -4rem;
+        background: var(--surface);
+        color: var(--accent);
+        padding: 0.6rem 1rem;
+        border-radius: 0.6rem;
+        z-index: 20;
+      }
+
+      .skip:focus {
+        top: 0.75rem;
+      }
+
+      .wrap {
+        width: min(var(--wide), calc(100% - 2rem));
+        margin-inline: auto;
+      }
+
+      .header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: rgba(255, 255, 255, 0.92);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .header__inner {
+        min-height: var(--header);
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding-block: 0.4rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        text-decoration: none;
+        color: var(--ink);
+        margin-right: auto;
+      }
+
+      .brand img {
+        width: 2.75rem;
+        height: 2.75rem;
+        object-fit: contain;
+      }
+
+      .brand strong {
+        display: block;
+        font-family: var(--serif);
+        font-weight: 560;
+        font-size: 1.02rem;
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+      }
+
+      .brand__role {
+        display: block;
+        color: var(--muted);
+        font-size: 0.78rem;
+        letter-spacing: 0.01em;
+      }
+
+      @media (max-width: 959px) {
+        .brand__role {
+          display: none;
+        }
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .nav.is-open {
+        display: block;
+        position: absolute;
+        inset: var(--header) 0 auto 0;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+        padding: 0.5rem 1rem 1rem;
+      }
+
+      .nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+      }
+
+      .nav a {
+        display: block;
+        text-decoration: none;
+        color: var(--ink);
+        font-weight: 500;
+        padding: 0.75rem 0.25rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .menu {
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 0.45rem 0.85rem;
+        font: inherit;
+        font-weight: 600;
+        font-size: 0.92rem;
+        cursor: pointer;
+      }
+
+      .btn.header__wa {
+        display: none;
+      }
+
+      .hero {
+        padding: 1.5rem 0 3.25rem;
+      }
+
+      .hero__grid {
+        display: grid;
+        gap: 1.75rem;
+        align-items: start;
+      }
+
+      .kicker {
+        margin: 0 0 0.85rem;
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 0.82rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        font-weight: 560;
+        letter-spacing: -0.03em;
+        line-height: 1.12;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.15rem, 4vw, 3.25rem);
+      }
+
+      h1 em {
+        font-style: italic;
+        font-weight: 500;
+        color: var(--accent);
+      }
+
+      .lead {
+        margin: 1.15rem 0 0;
+        max-width: var(--measure);
+        font-size: 1.12rem;
+        color: var(--muted);
+      }
+
+      .facts {
+        margin: 1rem 0 0;
+        max-width: var(--measure);
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        min-height: 3rem;
+        padding: 0.7rem 1.2rem;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        text-decoration: none;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .btn--primary {
+        background: var(--accent);
+        color: #fff;
+      }
+
+      .btn--primary:hover {
+        background: var(--accent-dark);
+        color: #fff;
+      }
+
+      .btn--ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+
+      .btn--ghost:hover {
+        background: var(--surface);
+        color: var(--ink);
+      }
+
+      .btn svg {
+        width: 1.15rem;
+        height: 1.15rem;
+        fill: currentColor;
+      }
+
+      .hero__figure {
+        position: relative;
+        margin: 0;
+        order: -1;
+      }
+
+      .hero__figure img {
+        width: 100%;
+        height: min(70vw, 28rem);
+        object-fit: cover;
+        object-position: center 12%;
+        border-radius: 1.5rem;
+        box-shadow: var(--shadow);
+      }
+
+      .rating {
+        position: absolute;
+        left: 0.85rem;
+        bottom: 0.85rem;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        column-gap: 0.7rem;
+        row-gap: 0.05rem;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.95);
+        text-decoration: none;
+        color: var(--ink);
+        border-radius: 1rem;
+        padding: 0.7rem 0.9rem;
+        box-shadow: var(--shadow);
+      }
+
+      .rating:hover {
+        color: var(--ink);
+      }
+
+      .rating strong {
+        grid-row: span 2;
+        font-family: var(--serif);
+        font-size: 1.7rem;
+        font-weight: 560;
+        letter-spacing: -0.03em;
+      }
+
+      .rating__stars {
+        color: var(--gold);
+        letter-spacing: 0.08em;
+        font-size: 0.82rem;
+        line-height: 1;
+      }
+
+      .rating small {
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+
+      .band,
+      .section {
+        padding: 4.25rem 0;
+      }
+
+      .band {
+        background: var(--surface);
+        border-block: 1px solid var(--line);
+      }
+
+      .section__head {
+        max-width: 40rem;
+        margin-bottom: 2rem;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+      }
+
+      .section__head p,
+      .prose p {
+        color: var(--muted);
+      }
+
+      .prose p {
+        margin: 1rem 0 0;
+      }
+
+      .pillars {
+        list-style: none;
+        margin: 2.25rem 0 0;
+        padding: 0;
+        display: grid;
+        gap: 1.25rem;
+      }
+
+      .pillars li {
+        background: var(--bg);
+        border-radius: 1.1rem;
+        padding: 1.25rem 1.25rem 1.35rem;
+      }
+
+      .pillars span {
+        display: block;
+        font-family: var(--serif);
+        color: var(--accent);
+        font-size: 0.95rem;
+        margin-bottom: 0.35rem;
+      }
+
+      .pillars h3,
+      .services h3,
+      .panel h3 {
+        margin: 0;
+        font-size: 1.25rem;
+      }
+
+      .pillars p,
+      .services p {
+        margin: 0.4rem 0 0;
+        color: var(--muted);
+      }
+
+      .note {
+        margin: 1.5rem 0 0;
+        padding-top: 1rem;
+        border-top: 1px solid var(--line);
+        color: var(--ink);
+      }
+
+      .services {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        border-top: 1px solid var(--line);
+      }
+
+      .services li {
+        padding: 1.35rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .aside-line {
+        margin: 1.25rem 0 0;
+        color: var(--muted);
+      }
+
+      .split {
+        display: grid;
+        gap: 2rem;
+        align-items: start;
+      }
+
+      .split figure {
+        margin: 0;
+      }
+
+      .split img {
+        width: 100%;
+        aspect-ratio: 5 / 4;
+        object-fit: cover;
+        object-position: center 40%;
+        border-radius: 1.4rem;
+      }
+
+      .split figcaption {
+        margin-top: 0.6rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .creds {
+        margin: 1.25rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .creds li {
+        padding: 0.75rem 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .creds li:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .creds strong {
+        display: block;
+      }
+
+      .creds span {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      details {
+        margin-top: 1.25rem;
+        border-top: 1px solid var(--line);
+      }
+
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        padding: 0.9rem 0;
+        list-style: none;
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      summary::after {
+        content: "+";
+        float: right;
+        color: var(--accent);
+        font-weight: 500;
+        font-size: 1.3rem;
+        line-height: 1;
+      }
+
+      details[open] summary::after {
+        content: "–";
+      }
+
+      .study {
+        margin: 0;
+        padding: 0 0 0.5rem;
+        list-style: none;
+        color: var(--muted);
+      }
+
+      .study li {
+        padding: 0.35rem 0;
+      }
+
+      .faq {
+        display: grid;
+        gap: 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .faq details {
+        margin: 0;
+      }
+
+      .faq p {
+        margin: 0 0 1rem;
+        color: var(--muted);
+        max-width: 42rem;
+      }
+
+      .contact {
+        display: grid;
+        gap: 1.25rem;
+      }
+
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 1.4rem;
+        padding: 1.4rem;
+      }
+
+      .panel p,
+      .hours {
+        margin: 0.35rem 0 0;
+      }
+
+      .hours {
+        padding: 0;
+        list-style: none;
+      }
+
+      .hours li {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.35rem 0;
+      }
+
+      .hours span:last-child {
+        color: var(--muted);
+      }
+
+      .fine {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .stack {
+        display: grid;
+        gap: 0.7rem;
+        margin-top: 1.1rem;
+      }
+
+      form {
+        display: grid;
+        gap: 0.85rem;
+      }
+
+      label {
+        display: grid;
+        gap: 0.3rem;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        font: inherit;
+        color: var(--ink);
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 0.8rem;
+        padding: 0.75rem 0.85rem;
+      }
+
+      textarea {
+        min-height: 7rem;
+        resize: vertical;
+      }
+
+      .check {
+        display: flex;
+        gap: 0.65rem;
+        align-items: flex-start;
+        font-weight: 500;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .check input {
+        width: 1.1rem;
+        height: 1.1rem;
+        margin-top: 0.2rem;
+        accent-color: var(--accent);
+      }
+
+      .form-note {
+        margin: 0;
+        padding: 0.8rem 0.9rem;
+        background: var(--soft);
+        border-radius: 0.8rem;
+      }
+
+      .footer {
+        padding: 2rem 0 6.5rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .footer strong {
+        color: var(--ink);
+      }
+
+      .footer nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem 1rem;
+        margin: 0.8rem 0;
+      }
+
+      .dock {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 12;
+        display: flex;
+        gap: 0.6rem;
+        padding: 0.7rem 0.85rem calc(0.7rem + env(safe-area-inset-bottom));
+        background: rgba(255, 255, 255, 0.96);
+        border-top: 1px solid var(--line);
+      }
+
+      .dock .btn {
+        flex: 1;
+      }
+
+      @media (min-width: 800px) {
+        .pillars,
+        .services {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .services li:nth-child(odd) {
+          padding-right: 1.75rem;
+        }
+
+        .services li:nth-child(even) {
+          padding-left: 1.75rem;
+          border-left: 1px solid var(--line);
+        }
+
+        .pillars {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media (min-width: 960px) {
+        .menu,
+        .dock {
+          display: none;
+        }
+
+        .btn.header__wa {
+          display: inline-flex;
+        }
+
+        .nav,
+        .nav.is-open {
+          display: block;
+          position: static;
+          background: transparent;
+          border: 0;
+          padding: 0;
+        }
+
+        .nav ul {
+          display: flex;
+          align-items: center;
+          gap: 1.1rem;
+        }
+
+        .nav a {
+          padding: 0;
+          border: 0;
+          font-size: 0.98rem;
+        }
+
+        .hero {
+          padding: 2.5rem 0 4.5rem;
+        }
+
+        .hero__grid,
+        .split,
+        .contact {
+          grid-template-columns: 1.15fr 0.85fr;
+          gap: 3.5rem;
+        }
+
+        .hero__figure {
+          order: 0;
+        }
+
+        .hero__figure img {
+          height: min(68vh, 34rem);
+        }
+
+        .contact {
+          grid-template-columns: 0.85fr 1.15fr;
+        }
+
+        .footer {
+          padding-bottom: 2.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Ir al contenido</a>
+
+    <header class="header">
+      <div class="wrap header__inner">
+        <a class="brand" href="#inicio">
+          <img src="../assets/images/brand/logo-teal-transparent.png" width="136" height="136" alt="" />
+          <span>
+            <strong>Dra. Angélica Granados Silva</strong>
+            <span class="brand__role">Especialista en medicina familiar</span>
+          </span>
+        </a>
+        <nav class="nav" id="nav" data-nav aria-label="Principal">
+          <ul>
+            <li><a href="#especialidad">La especialidad</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#preguntas">Preguntas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="../blog/">Blog</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--primary header__wa" href="https://wa.me/573107700625?text=Hola%2C%20Dra.%20Ang%C3%A9lica.%20Vi%20tu%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20contigo.">WhatsApp</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menú</button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="titulo">
+        <div class="wrap hero__grid">
+          <div>
+            <p class="kicker">La Mesa, Cundinamarca</p>
+            <h1 id="titulo">Tu médica de familia en La Mesa, <em>con tiempo para conocerte</em></h1>
+            <p class="lead">
+              Soy la Dra. Angélica Granados Silva, especialista en medicina familiar con formación en el
+              Hospital Clínic de Barcelona. Atiendo a toda la familia, de bebés a abuelos: prevención,
+              enfermedades crónicas y casos que se sienten complicados.
+            </p>
+            <div class="actions">
+              <a
+                class="btn btn--primary"
+                href="https://wa.me/573107700625?text=Hola%2C%20Dra.%20Ang%C3%A9lica.%20Vi%20tu%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20contigo."
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 14.05c-.24.68-1.2 1.24-1.96 1.4-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.17-4.95-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.26-.29.58-.36.77-.36h.55c.18 0 .41-.07.64.49.24.58.82 2 .89 2.15.07.14.12.32.02.51-.1.19-.14.31-.28.48-.14.17-.29.37-.42.5-.14.14-.28.29-.12.56.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.14.42.12.58-.07.16-.19.67-.78.85-1.05.18-.27.36-.22.6-.13.24.09 1.54.73 1.8.86.27.13.44.2.51.31.07.11.07.64-.17 1.32z"
+                  />
+                </svg>
+                Escríbeme por WhatsApp
+              </a>
+              <a class="btn btn--ghost" href="#especialidad">Qué es una médica familiar</a>
+            </div>
+            <p class="facts">
+              Consulta particular en La Mesa · Videoconsulta y visitas a domicilio · Lunes a viernes 8:00 a
+              17:00, sábados 9:00 a 13:00
+            </p>
+          </div>
+          <figure class="hero__figure">
+            <img
+              src="../assets/images/about/angelica.jpg"
+              width="960"
+              height="1280"
+              alt="Dra. Angélica Granados Silva, especialista en medicina familiar, en su consultorio."
+            />
+            <a
+              class="rating"
+              href="https://www.google.com/maps/place/Dra+Ang%C3%A9lica+Granados+Silva/@4.6295574,-74.4663571,17z/data=!3m1!4b1!4m6!3m5!1s0x8e3f6dbfb6b03a81:0xc8681e50ade61c32!8m2!3d4.6295574!4d-74.4663571!16s%2Fg%2F11njk6g2j9"
+            >
+              <strong>5,0</strong>
+              <span class="rating__stars" aria-hidden="true">★★★★★</span>
+              <small>en Google</small>
+            </a>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band" id="especialidad" aria-labelledby="titulo-especialidad">
+        <div class="wrap">
+          <div class="section__head prose">
+            <h2 id="titulo-especialidad">¿Qué es una médica familiar?</h2>
+            <p>
+              Soy especialista en medicina familiar. Después de la carrera de medicina estudié una especialidad
+              de varios años en el Hospital Clínic de Barcelona, pensada para acompañar a la persona completa y
+              a su familia a lo largo de la vida.
+            </p>
+            <p>
+              En mi consulta tengo tiempo para escucharte, revisar tu historia completa y entender cómo vives.
+              Hago prevención y chequeos, sigo enfermedades crónicas como la diabetes o la presión alta, y te
+              ayudo a juntar lo que dicen tus otros médicos para que tu cuidado tenga sentido.
+            </p>
+          </div>
+          <ol class="pillars">
+            <li>
+              <span>01</span>
+              <h3>Una especialidad</h3>
+              <p>Varios años de formación después del pregrado. Un médico general no ha hecho esa especialidad.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <h3>Tiempo de consulta</h3>
+              <p>Hay espacio para más de un motivo, para examinarte y para explicarte el plan con calma.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <h3>Una sola historia</h3>
+              <p>Reúno lo que dicen tus otros médicos, para que los tratamientos no queden cada uno por su lado.</p>
+            </li>
+          </ol>
+          <p class="note">No reemplazo a tu EPS ni a urgencias. Me sumo a ellos. Si no sabes por dónde empezar, escríbeme y lo vemos.</p>
+        </div>
+      </section>
+
+      <section class="section" id="servicios" aria-labelledby="titulo-servicios">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="titulo-servicios">Cómo te puedo acompañar</h2>
+            <p>Atención particular, en el consultorio o donde tu caso lo permita.</p>
+          </div>
+          <ul class="services">
+            <li>
+              <h3>Consulta de medicina familiar</h3>
+              <p>Primera consulta y seguimiento, con tiempo para ver tu historia completa.</p>
+            </li>
+            <li>
+              <h3>Enfermedades crónicas</h3>
+              <p>Diabetes, presión alta, colesterol y otras condiciones que necesitan continuidad.</p>
+            </li>
+            <li>
+              <h3>Prevención y chequeos</h3>
+              <p>Controles, hábitos y detección a tiempo, no solo cuando ya hay un síntoma.</p>
+            </li>
+            <li>
+              <h3>Niños, adultos y abuelos</h3>
+              <p>Una misma médica puede conocer a toda la familia, en cada etapa.</p>
+            </li>
+            <li>
+              <h3>Videoconsulta</h3>
+              <p>Cuando el caso lo permite, sin desplazarte hasta La Mesa.</p>
+            </li>
+            <li>
+              <h3>Visita a domicilio</h3>
+              <p>En La Mesa y la región del Tequendama, con cita previa.</p>
+            </li>
+          </ul>
+          <p class="aside-line">
+            También expido certificados médicos cuando la valoración lo permite. La consulta puede ser en
+            español, inglés, francés o catalán.
+          </p>
+        </div>
+      </section>
+
+      <section class="band" id="sobre-mi" aria-labelledby="titulo-sobre">
+        <div class="wrap split">
+          <figure>
+            <img
+              src="../assets/images/medfam/angelica-la-mesa-heart.jpg"
+              width="1536"
+              height="858"
+              alt="Dra. Angélica Granados Silva en el parque principal de La Mesa."
+            />
+            <figcaption>Consultorio en La Mesa, Cundinamarca.</figcaption>
+          </figure>
+          <div class="prose">
+            <h2 id="titulo-sobre">Formación en Bogotá y en Barcelona</h2>
+            <p>
+              Estudié medicina en la Pontificia Universidad Javeriana y la especialidad en medicina familiar y
+              comunitaria en el Hospital Clínic de Barcelona. Trabajé más de diez años en el sistema público
+              de España, en el CAP Casanova, y también en atención domiciliaria de adultos mayores y de
+              pacientes con varias enfermedades a la vez.
+            </p>
+            <p>Quiero ser la médica que ya conoce tu historia, para que no tengas que contarla desde cero cada vez.</p>
+            <ul class="creds">
+              <li>
+                <strong>Médico cirujano</strong>
+                <span>Pontificia Universidad Javeriana · Bogotá</span>
+              </li>
+              <li>
+                <strong>Especialista en medicina familiar y comunitaria</strong>
+                <span>Hospital Clínic de Barcelona · España</span>
+              </li>
+              <li>
+                <strong>Más de una década de ejercicio</strong>
+                <span>Atención primaria y domicilio, Barcelona</span>
+              </li>
+            </ul>
+            <details>
+              <summary>Otra formación</summary>
+              <ul class="study">
+                <li>Abordaje del paciente con cronicidad compleja · semFYC</li>
+                <li>Máster en razonamiento y práctica clínica · Universidad de Alcalá</li>
+                <li>Cuidados paliativos · Deusto Salud</li>
+                <li>Electrocardiograma para medicina · Mundo Sanitario</li>
+                <li>Metodología científica en atención primaria · CAPSBE, Barcelona</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="preguntas" aria-labelledby="titulo-preguntas">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>¿Qué diferencia hay entre un médico familiar y un médico general?</summary>
+              <p>
+                La medicina familiar es una especialidad, con varios años de formación después de la carrera.
+                Un médico general es un médico de pregrado, sin esa especialidad. En la consulta acompaño a la
+                persona completa y a su familia, con prevención y seguimiento en el tiempo.
+              </p>
+            </details>
+            <details>
+              <summary>¿Atiendes con EPS?</summary>
+              <p>
+                Es atención particular, sin convenio con EPS. Tus autorizaciones, remisiones y urgencias siguen
+                con tu EPS. Me sumo a ese cuidado. No lo reemplazo.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cuánto cuesta la consulta?</summary>
+              <p>El valor se confirma por WhatsApp al pedir la cita. La atención es particular.</p>
+            </details>
+            <details>
+              <summary>¿Atiendes niños y adultos mayores?</summary>
+              <p>Sí. Atiendo a todas las edades, desde bebés hasta abuelos.</p>
+            </details>
+            <details>
+              <summary>¿Hay videoconsulta o visita a domicilio?</summary>
+              <p>
+                Sí, según el caso. La visita a domicilio es en La Mesa y la región del Tequendama, con cita
+                previa.
+              </p>
+            </details>
+            <details>
+              <summary>¿En qué piso queda el consultorio?</summary>
+              <p>Calle 8 #24-12, Torres Andaki, piso 2, La Mesa. El horario puede variar en festivos.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="contacto" aria-labelledby="titulo-contacto">
+        <div class="wrap contact">
+          <div class="panel">
+            <h2 id="titulo-contacto">Pide tu cita</h2>
+            <h3>Consultorio</h3>
+            <p>
+              Calle 8 #24-12<br />
+              Torres Andaki, piso 2<br />
+              La Mesa, Cundinamarca
+            </p>
+            <h3>Horario</h3>
+            <ul class="hours">
+              <li><span>Lunes a viernes</span><span>8:00 – 17:00</span></li>
+              <li><span>Sábado</span><span>9:00 – 13:00</span></li>
+              <li><span>Domingo</span><span>Cerrado</span></li>
+            </ul>
+            <p class="fine">El horario puede variar en festivos.</p>
+            <div class="stack">
+              <a
+                class="btn btn--primary"
+                href="https://wa.me/573107700625?text=Hola%2C%20Dra.%20Ang%C3%A9lica.%20Vi%20tu%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20contigo."
+                >Escríbeme por WhatsApp</a
+              >
+              <a class="btn btn--ghost" href="tel:+573107700625">Llamar al 310 770 0625</a>
+              <a class="btn btn--ghost" href="mailto:doc.angelica@medicina-familiar.co">doc.angelica@medicina-familiar.co</a>
+              <a
+                class="btn btn--ghost"
+                href="https://www.google.com/maps/place/Dra+Ang%C3%A9lica+Granados+Silva/@4.6295574,-74.4663571,17z/data=!3m1!4b1!4m6!3m5!1s0x8e3f6dbfb6b03a81:0xc8681e50ade61c32!8m2!3d4.6295574!4d-74.4663571!16s%2Fg%2F11njk6g2j9"
+                >Cómo llegar</a
+              >
+            </div>
+          </div>
+          <div class="panel">
+            <h3>O déjame tus datos</h3>
+            <p class="fine">Nombre y teléfono alcanzan. No hace falta escribir detalles de tu salud.</p>
+            <form data-form>
+              <label>
+                Nombre
+                <input name="nombre" autocomplete="name" required />
+              </label>
+              <label>
+                Teléfono
+                <input name="telefono" type="tel" autocomplete="tel" required />
+              </label>
+              <label>
+                Correo
+                <input name="correo" type="email" autocomplete="email" />
+              </label>
+              <label>
+                Mensaje
+                <textarea name="mensaje" placeholder="Por ejemplo: quiero una cita esta semana."></textarea>
+              </label>
+              <label class="check">
+                <input type="checkbox" name="autoriza" required />
+                <span>
+                  Autorizo a la Dra. Angélica a usar estos datos solo para responderme sobre la cita.
+                  <a href="#datos">Ver el aviso de datos</a>.
+                </span>
+              </label>
+              <button class="btn btn--primary" type="submit">Enviar</button>
+              <p class="form-note" data-form-note hidden>
+                Este borrador no envía el formulario. Para una cita de verdad, escríbeme por WhatsApp.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <strong>Dra. Angélica Granados Silva</strong>
+        <p>
+          Especialista en medicina familiar y comunitaria.<br />
+          Calle 8 #24-12, Torres Andaki, piso 2, La Mesa, Cundinamarca.
+        </p>
+        <nav aria-label="Pie de página">
+          <a href="#especialidad">La especialidad</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+          <a href="../blog/">Blog</a>
+          <a href="#datos">Datos personales</a>
+        </nav>
+        <p id="datos">
+          La responsable de los datos del formulario es la Dra. Angélica Granados Silva. Sirven para responder
+          una solicitud de cita. Puedes pedir acceso, corrección o eliminación en
+          doc.angelica@medicina-familiar.co. Este aviso es una maqueta y tiene que revisarlo un profesional
+          en protección de datos antes de publicarse.
+        </p>
+      </div>
+    </footer>
+
+    <div class="dock">
+      <a
+        class="btn btn--primary"
+        href="https://wa.me/573107700625?text=Hola%2C%20Dra.%20Ang%C3%A9lica.%20Vi%20tu%20web%20y%20me%20gustar%C3%ADa%20pedir%20cita%20contigo."
+        >WhatsApp</a
+      >
+      <a class="btn btn--ghost" href="tel:+573107700625">Llamar</a>
+    </div>
+
+    <script>
+      const menu = document.querySelector("[data-menu]");
+      const nav = document.querySelector("[data-nav]");
+
+      menu.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        menu.setAttribute("aria-expanded", String(open));
+      });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("is-open");
+          menu.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      const form = document.querySelector("[data-form]");
+      const formNote = document.querySelector("[data-form-note]");
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        formNote.hidden = false;
+      });
+    </script>
+  </body>
+</html>

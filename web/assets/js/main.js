@@ -719,6 +719,17 @@ function syncViewportChromeHeightsOnLayoutChange() {
   syncViewportChromeHeights();
 }
 
+/** Keeps the current page open when the hero WhatsApp button is used. */
+function openHeroWhatsappInNewTab() {
+  const link = document.querySelector(".landing-intro__actions a[href*='wa.me']");
+  if (!(link instanceof HTMLAnchorElement)) return;
+
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    window.open(link.href, "_blank", "noopener,noreferrer");
+  });
+}
+
 /** Prevents a tiny initial scroll offset on mobile landing (toolbar / subpixel drift). */
 function ensureInitialScrollAtTop() {
   if (window.location.hash) return;
@@ -737,6 +748,7 @@ function init() {
 
   syncViewportChromeHeights();
   ensureInitialScrollAtTop();
+  openHeroWhatsappInNewTab();
   window.requestAnimationFrame(() => {
     syncViewportChromeHeights();
     ensureInitialScrollAtTop();
