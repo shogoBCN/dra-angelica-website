@@ -114,7 +114,14 @@ export function trackContactFormConversion() {
 export function classifyLeadClickConversion(href) {
   if (!href) return null;
   if (href.startsWith("mailto:")) return "emailClick";
-  if (href.startsWith("tel:") || href.includes("wa.me")) return "whatsappClick";
+  if (
+    href.startsWith("tel:") ||
+    href.includes("wa.me") ||
+    href.includes("web.whatsapp.com") ||
+    href.includes("api.whatsapp.com")
+  ) {
+    return "whatsappClick";
+  }
   if (isGoogleMapsLink(href)) return "mapsOpen";
   return null;
 }

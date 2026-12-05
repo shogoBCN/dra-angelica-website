@@ -50,11 +50,6 @@
     ],
     "redirects": [
       {
-        "regex": "^/agendar/?$",
-        "destination": "https://wa.me/573107700625?text=Hola%20Dra.%20Ang%C3%A9lica%2C%20te%20vi%20en%20Google%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20para%20agendar%20una%20cita.",
-        "type": 302
-      },
-      {
         "regex": "^/(.+)/index\\.html$",
         "destination": "/:1/",
         "type": 301
@@ -146,6 +141,7 @@
             "key": "Strict-Transport-Security",
             "value": "max-age=31536000; includeSubDomains"
           },
+          { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate, max-age=0" },
           { "key": "X-Content-Type-Options", "value": "nosniff" },
           { "key": "X-Frame-Options", "value": "DENY" },
           {

@@ -79,7 +79,14 @@ function classifyClickLinkType(href) {
   if (!href) return LINK_TYPES.none;
   if (href.startsWith("#")) return LINK_TYPES.anchor;
   if (href.startsWith("mailto:")) return LINK_TYPES.email;
-  if (href.startsWith("tel:") || href.includes("wa.me")) return LINK_TYPES.phoneOrWhatsapp;
+  if (
+    href.startsWith("tel:") ||
+    href.includes("wa.me") ||
+    href.includes("web.whatsapp.com") ||
+    href.includes("api.whatsapp.com")
+  ) {
+    return LINK_TYPES.phoneOrWhatsapp;
+  }
 
   try {
     const resolvedUrl = new URL(href, window.location.origin);

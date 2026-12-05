@@ -22,6 +22,7 @@
 /** Section `#id`s that appear in the main nav and hero CTAs - order matches visual flow. */
 const MAIN_NAV_SECTION_IDS = Object.freeze([
   "inicio",
+  "testimonios",
   "sobre-mi",
   "medicina-familiar",
   "servicios",
@@ -30,7 +31,7 @@ const MAIN_NAV_SECTION_IDS = Object.freeze([
 ]);
 
 /** Breakpoint reused for collapsing the horizontal nav behind the menu toggle. */
-const COLLAPSED_NAV_MEDIA_QUERY = "(max-width: 1099px)";
+const COLLAPSED_NAV_MEDIA_QUERY = "(max-width: 1279px)";
 
 /** Below this width infotips use fixed positioning and viewport clamping. */
 const INFOTIP_MOBILE_MEDIA_QUERY = "(max-width: 639px)";
@@ -719,17 +720,6 @@ function syncViewportChromeHeightsOnLayoutChange() {
   syncViewportChromeHeights();
 }
 
-/** Keeps the current page open when the hero WhatsApp button is used. */
-function openHeroWhatsappInNewTab() {
-  const link = document.querySelector(".landing-intro__actions a[href*='wa.me']");
-  if (!(link instanceof HTMLAnchorElement)) return;
-
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    window.open(link.href, "_blank", "noopener,noreferrer");
-  });
-}
-
 /** Prevents a tiny initial scroll offset on mobile landing (toolbar / subpixel drift). */
 function ensureInitialScrollAtTop() {
   if (window.location.hash) return;
@@ -748,7 +738,6 @@ function init() {
 
   syncViewportChromeHeights();
   ensureInitialScrollAtTop();
-  openHeroWhatsappInNewTab();
   window.requestAnimationFrame(() => {
     syncViewportChromeHeights();
     ensureInitialScrollAtTop();
