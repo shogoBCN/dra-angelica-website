@@ -49,7 +49,6 @@
   --shadow-header: 0 1px 0 rgba(26, 34, 40, 0.06);
   --header-h: calc(4.95rem - 2px);
   --footer-h: clamp(2.65rem, calc(0.82rem + var(--header-h) * 0.34), 3.1rem);
-  --legal-bar-h: 1.65rem;
   --space-section: clamp(3.25rem, 10vw, 5.5rem);
   --max-text: 38rem;
   --max-wide: 68rem;
@@ -66,13 +65,6 @@ html {
   scrollbar-gutter: stable;
   scroll-padding-top: var(--header-h-measured, var(--header-h));
   scroll-padding-bottom: calc(var(--footer-h) + env(safe-area-inset-bottom, 0px) + 0.75rem);
-}
-
-html:has(.legal-bar) {
-  scroll-padding-bottom: calc(
-    var(--footer-h-measured, var(--footer-h)) + var(--legal-bar-h) + env(safe-area-inset-bottom, 0px) +
-      0.75rem
-  );
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -105,12 +97,6 @@ body {
   display: flex;
   flex-direction: column;
   padding-bottom: calc(var(--footer-h) + env(safe-area-inset-bottom, 0px));
-}
-
-body:has(.legal-bar) {
-  padding-bottom: calc(
-    var(--footer-h-measured, var(--footer-h)) + var(--legal-bar-h) + env(safe-area-inset-bottom, 0px)
-  );
 }
 
 .skip-link {
@@ -2547,19 +2533,14 @@ body.nav-open {
 }
 
 .legal-bar {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: var(--footer-h-measured, calc(var(--footer-h) + env(safe-area-inset-bottom, 0px)));
-  z-index: 170;
-  box-sizing: border-box;
-  height: var(--legal-bar-h);
   display: flex;
   align-items: center;
-  padding-left: calc(1.25rem + env(safe-area-inset-left, 0px));
-  padding-right: calc(1.25rem + env(safe-area-inset-right, 0px));
-  background: var(--color-surface);
+  margin-top: auto;
+  margin-bottom: 0.35rem;
+  padding: 0.7rem calc(1.25rem + env(safe-area-inset-right, 0px)) 0.55rem
+    calc(1.25rem + env(safe-area-inset-left, 0px));
   border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
   color: var(--color-accent);
   font-size: 0.75rem;
   font-weight: 600;
@@ -2835,8 +2816,7 @@ body.nav-open {
 .landing.landing--intro {
   box-sizing: border-box;
   height: calc(
-    100svh - var(--header-h-measured, var(--header-h)) - var(--footer-h-measured, var(--footer-h)) -
-      var(--legal-bar-h)
+    100svh - var(--header-h-measured, var(--header-h)) - var(--footer-h-measured, var(--footer-h))
   );
   min-height: 0;
   display: flex;
@@ -2984,7 +2964,7 @@ body.nav-open {
   .landing.landing--intro.section {
     height: calc(
       100svh - var(--header-h-measured, var(--header-h)) - var(--footer-h-measured, var(--footer-h)) -
-        var(--legal-bar-h) - env(safe-area-inset-bottom, 0px)
+        env(safe-area-inset-bottom, 0px)
     );
     padding: 0.55rem 1rem 0.4rem;
   }
