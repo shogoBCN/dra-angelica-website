@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "slug": "dengue-en-colombia",
+      "title": "Dengue en Colombia: lo que necesitas saber hoy",
+      "excerpt": "El dengue sigue circulando en Colombia, también en La Mesa. Cómo reconocerlo, qué hacer, qué no tomar y cuándo ir a urgencias.",
+      "publishedAt": "2026-12-06T21:18:30.103Z",
+      "categories": [
+        "prevencion",
+        "medicina-familiar"
+      ],
+      "coverImageUrl": "/assets/images/blog/blog-dengue-en-colombia.jpg",
+      "coverImageAlt": "Hombre con fiebre en la cama, junto a un mosquito Aedes aegypti picando la piel; a un lado, los síntomas: fiebre, dolor de cabeza, náuseas, vómito y dolor de cuerpo",
+      "shareImageUrl": "/assets/images/blog/blog-dengue-en-colombia.jpg",
+      "shareImageAlt": "Hombre con fiebre en la cama, junto a un mosquito Aedes aegypti picando la piel; a un lado, los síntomas: fiebre, dolor de cabeza, náuseas, vómito y dolor de cuerpo"
+    },
+    {
       "slug": "bajar-de-peso-despues-de-los-40",
       "title": "¿Por qué después de los 40 cuesta tanto bajar de peso?",
       "excerpt": "Comes igual que hace diez años y la báscula no se mueve. Qué cambia después de los 40 y qué sí funciona para bajar grasa sin perder músculo.",
