@@ -59,7 +59,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/main.css?v=6" />
     <link rel="preload" as="image" href="assets/images/about/angelica-hero.jpg" />
   </head>
   <body>
@@ -1567,12 +1567,15 @@
         <div class="promo-dialog__copy">
         <h2 id="promo-navidad-title" class="promo-dialog__title">Navidad en Salud</h2>
         <div class="promo-dialog__offer">
-          <p class="promo-dialog__discount">−33%</p>
-          <p class="promo-dialog__price">$100.000</p>
-          <p class="promo-dialog__service">Medicina familiar</p>
-          <p class="promo-dialog__when">Todo diciembre</p>
-          <p class="promo-dialog__currency">COP</p>
-          <p class="promo-dialog__was">Antes <s>$150.000</s></p>
+          <div class="promo-dialog__col">
+            <p class="promo-dialog__discount">−33%</p>
+            <p class="promo-dialog__service">en la consulta de<br />medicina familiar</p>
+          </div>
+          <div class="promo-dialog__col">
+            <p class="promo-dialog__price">$100.000</p>
+            <p class="promo-dialog__was">Antes <s>$150.000</s></p>
+            <p class="promo-dialog__when">Todo diciembre</p>
+          </div>
         </div>
         <a
           class="promo-dialog__cta"
@@ -1599,6 +1602,6 @@
     <!-- En producción, `npm run build` reemplaza la siguiente etiqueta por JSON-LD en línea (desde assets/seo/schema.json). -->
     <script type="application/ld+json" src="assets/seo/schema.json"></script>
     <script type="module" src="assets/analytics/index.js"></script>
-    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/main.js?v=3" defer></script>
   </body>
 </html>
