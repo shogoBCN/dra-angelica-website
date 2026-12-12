@@ -14,7 +14,7 @@
       "paymentAccepted": ["Efectivo", "Transferencia bancaria"],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle 8 # 24-12, Centro Comercial Andaki, Consultorio 7",
+        "streetAddress": "Calle 8 # 24-12, Torres Andaki",
         "addressLocality": "La Mesa",
         "addressRegion": "Cundinamarca",
         "addressCountry": "CO"
@@ -120,7 +120,7 @@
       "@type": "WebPage",
       "@id": "https://medicina-familiar.co/#webpage",
       "url": "https://medicina-familiar.co/",
-      "name": "Medicina familiar y consultorio en La Mesa, Cundinamarca | Dra. Angélica Granados Silva",
+      "name": "Médica familiar en La Mesa | Dra. Angélica Granados Silva",
       "isPartOf": { "@id": "https://medicina-familiar.co/#website" },
       "about": { "@id": "https://medicina-familiar.co/#clinic" },
       "primaryImageOfPage": {
@@ -173,7 +173,7 @@
           "name": "¿El consultorio tiene convenio con EPS o es atención particular?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Es atención particular: solicitas la cita y los honorarios se cancelan directamente en el consultorio. Las autorizaciones, remisiones y urgencias de alta complejidad gestionadas por tu EPS siguen el curso normal con tu aseguradora."
+            "text": "Es atención particular, sin convenio con EPS. En el consultorio el pago es en efectivo o por transferencia. La videoconsulta y la visita a domicilio se pagan por transferencia; al confirmar la cita por WhatsApp te indicamos cómo hacerlo. Las autorizaciones, remisiones y urgencias de alta complejidad gestionadas por tu EPS siguen el curso normal con tu aseguradora."
           }
         },
         {
@@ -213,7 +213,7 @@
           "name": "¿Dónde queda el consultorio y cómo puedes pedir cita?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "En el Centro Comercial Andaki - Consultorio 7, La Mesa (Cundinamarca); el mapa y la dirección están más arriba en esta página. Lo más ágil suele ser WhatsApp al 310 770 0625 o el formulario de contacto."
+            "text": "En Torres Andaki, La Mesa (Cundinamarca). El mapa y la dirección están más abajo, en Contacto. Lo más ágil suele ser WhatsApp al 310 770 0625 o el formulario de contacto."
           }
         }
       ]

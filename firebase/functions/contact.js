@@ -9,7 +9,7 @@ const EMAIL_RE =
 
 /**
  * @param {unknown} body
- * @returns {{ ok: true, data: { name: string, email: string, telefono: string, mensaje: string, honey: string } } | { ok: false, message: string }}
+ * @returns {{ ok: true, data: { name: string, email: string, telefono: string, mensaje: string, honey: string, autorizacion: string } } | { ok: false, message: string }}
  */
 export function parseContactPayload(body) {
   if (!body || typeof body !== "object") {
@@ -22,6 +22,7 @@ export function parseContactPayload(body) {
   const telefono = String(record.telefono ?? "").trim();
   const mensaje = String(record.mensaje ?? "").trim();
   const honey = String(record._honey ?? "").trim();
+  const autorizacion = String(record.autorizacion ?? "").trim().toLowerCase();
 
   if (name.length < 1 || name.length > MAX_NAME) {
     return { ok: false, message: "Indica tu nombre (máximo 120 caracteres)." };
@@ -38,8 +39,14 @@ export function parseContactPayload(body) {
       message: `El mensaje debe tener entre ${MIN_MESSAGE} y ${MAX_MESSAGE} caracteres.`,
     };
   }
+  if (autorizacion !== "si") {
+    return {
+      ok: false,
+      message: "Para enviar el mensaje, acepta la política de privacidad.",
+    };
+  }
 
-  return { ok: true, data: { name, email, telefono, mensaje, honey } };
+  return { ok: true, data: { name, email, telefono, mensaje, honey, autorizacion } };
 }
 
 /**
@@ -57,6 +64,7 @@ export function buildContactEmail(data) {
     "Mensaje:",
     data.mensaje,
     "",
+    "Autorización para responder la solicitud: sí",
     `Enviado: ${new Date().toISOString()}`,
   ];
   return {
