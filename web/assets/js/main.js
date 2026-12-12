@@ -730,9 +730,9 @@ function ensureInitialScrollAtTop() {
 
 /**
  * Homepage offer for Navidad en Salud (33% off the consult, all of December).
- * Opens on load during December. The close button, Escape, or a click outside
- * the card dismisses it. Closing it hides the dialog for the rest of the tab
- * session. `?promo=navidad` forces it open for review.
+ * Opens on every load during December, including a reload. The close button,
+ * Escape, or a click outside the card hides it until the next visit.
+ * `?promo=navidad` forces it open for review outside December.
  */
 function initDecemberPromo() {
   const root = document.querySelector("[data-promo-dialog]");
@@ -740,16 +740,8 @@ function initDecemberPromo() {
 
   const forced = new URLSearchParams(window.location.search).get("promo") === "navidad";
   const inDecember = new Date().getMonth() === 11;
-  const dismissKey = "mf-navidad-promo-dismissed";
 
-  let dismissed = false;
-  try {
-    dismissed = sessionStorage.getItem(dismissKey) === "1";
-  } catch {
-    dismissed = false;
-  }
-
-  if (!forced && (!inDecember || dismissed)) return;
+  if (!forced && !inDecember) return;
 
   const panel = root.querySelector("[data-promo-panel]");
   const closeButton = root.querySelector("[data-promo-close]");
@@ -776,13 +768,6 @@ function initDecemberPromo() {
     inertTargets.forEach((el) => {
       el.removeAttribute("inert");
     });
-    if (!forced) {
-      try {
-        sessionStorage.setItem(dismissKey, "1");
-      } catch {
-        /* Private mode can block sessionStorage. The dialog still closes. */
-      }
-    }
     if (previouslyFocused && document.contains(previouslyFocused)) {
       previouslyFocused.focus();
     }
