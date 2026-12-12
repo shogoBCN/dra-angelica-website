@@ -12,6 +12,7 @@
  *  - Mis servicios: tarjetas interactivas con volteo (título ↔ detalle)
  *  - Landing carousel (#inicio): avance automático lento
  *  - FAQ: acordeón (solo un `<details>` abierto a la vez)
+ *  - December promo dialog (Navidad en Salud), homepage only
  *  - Analytics hooks via window.SiteAnalytics (loaded from assets/analytics/)
  */
 
@@ -728,6 +729,103 @@ function ensureInitialScrollAtTop() {
 }
 
 /**
+ * Homepage offer for Navidad en Salud (33% off the consult, all of December).
+ * Opens on load during December. The close button, Escape, or a click outside
+ * the card dismisses it. Closing it hides the dialog for the rest of the tab
+ * session. `?promo=navidad` forces it open for review.
+ */
+function initDecemberPromo() {
+  const root = document.querySelector("[data-promo-dialog]");
+  if (!(root instanceof HTMLElement)) return;
+
+  const forced = new URLSearchParams(window.location.search).get("promo") === "navidad";
+  const inDecember = new Date().getMonth() === 11;
+  const dismissKey = "mf-navidad-promo-dismissed";
+
+  let dismissed = false;
+  try {
+    dismissed = sessionStorage.getItem(dismissKey) === "1";
+  } catch {
+    dismissed = false;
+  }
+
+  if (!forced && (!inDecember || dismissed)) return;
+
+  const panel = root.querySelector("[data-promo-panel]");
+  const closeButton = root.querySelector("[data-promo-close]");
+  if (!(panel instanceof HTMLElement) || !(closeButton instanceof HTMLButtonElement)) return;
+
+  const previouslyFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  const inertTargets = [
+    ...document.querySelectorAll("header, main, .legal-bar, .site-footer, .skip-link"),
+  ];
+
+  const open = () => {
+    root.hidden = false;
+    document.body.classList.add("promo-open");
+    inertTargets.forEach((el) => {
+      el.setAttribute("inert", "");
+    });
+    closeButton.focus();
+  };
+
+  const close = () => {
+    if (root.hidden) return;
+    root.hidden = true;
+    document.body.classList.remove("promo-open");
+    inertTargets.forEach((el) => {
+      el.removeAttribute("inert");
+    });
+    if (!forced) {
+      try {
+        sessionStorage.setItem(dismissKey, "1");
+      } catch {
+        /* Private mode can block sessionStorage. The dialog still closes. */
+      }
+    }
+    if (previouslyFocused && document.contains(previouslyFocused)) {
+      previouslyFocused.focus();
+    }
+  };
+
+  const focusable = () =>
+    [...panel.querySelectorAll("a[href], button:not([disabled])")].filter(
+      (el) => el instanceof HTMLElement,
+    );
+
+  closeButton.addEventListener("click", close);
+
+  root.addEventListener("pointerdown", (event) => {
+    if (root.hidden || event.button !== 0) return;
+    if (!(event.target instanceof Node) || panel.contains(event.target)) return;
+    close();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (root.hidden) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      close();
+      return;
+    }
+    if (event.key !== "Tab") return;
+    const items = focusable();
+    if (items.length === 0) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+
+  open();
+}
+
+/**
  * Boots every interactive behaviour needed after the markup exists.
  * Loads with `defer`, so DOM querySelector calls are safe immediately.
  */
@@ -836,6 +934,7 @@ function init() {
   initFaqAccordion();
 
   createInfotipController();
+  initDecemberPromo();
 }
 
 init();
